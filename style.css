@@ -1,0 +1,127 @@
+/* RESET DASAR */
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* CONTAINER UTAMA */
+.container {
+    width: 380px;
+    margin: 40px auto;
+    background-color: #93a8d4;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+/* JUDUL */
+h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* LABEL */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* INPUT, SELECT, TEXTAREA */
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 6px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* TEXTAREA */
+textarea {
+    resize: none;
+    height: 60px;
+}
+
+/* RADIO GROUP */
+.radio-group {
+    margin-top: 5px;
+}
+
+.radio-group label {
+    display: block;
+    font-weight: normal;
+    margin-top: 3px;
+}
+
+/* TOMBOL */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #1198d7;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #1b6572;
+}
+
+/* TOMBOL RESET */
+.reset {
+    background-color: #6c757d;
+    margin-top: 8px;
+}
+
+.reset:hover {
+    background-color: #5a6268;
+}
+
+/* PESAN ERROR & SUCCESS */
+.pesan {
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.success {
+    background-color: #c8f7c5;
+    color: #256029;
+}
+
+.error {
+    background-color: #f8d7da;
+    color: #842029;
+}
+
+/* HASIL PEMBELIAN */
+.hasil {
+    margin-top: 20px;
+    background-color: #f0f2f2;
+    padding: 15px;
+    border-radius: 8px;
+    line-height: 1.6;
+}
+
+/* JUDUL HASIL */
+.hasil h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #111;
+}
